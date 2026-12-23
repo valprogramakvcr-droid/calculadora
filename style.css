@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #2d2d4a);
+}
+
+.calculadora {
+  width: 100%;
+  max-width: 340px;
+  padding: 1.25rem;
+  background: #2a2a40;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);/*añade sombra*/
+}
+
+#pantalla {
+  min-height: 80px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: #1a1a2b;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 2.5rem;
+  text-align: right;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.teclas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+}
+
+.teclas button {
+  padding: 1rem 0;
+  border: none;
+  border-radius: 12px;
+  background: #3b3b5c;
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.1s;
+}
+
+.teclas button:hover {
+  filter: brightness(1.2);
+}
+
+.teclas button:active {
+  transform: scale(0.94);
+}
+
+.especial {
+  background: #e0576f !important;
+}
+
+.operador {
+  background: #667eea !important;
+}
+
+.igual {
+  grid-row: span 2;
+  background: #43b581 !important;
+}
+
+.cero {
+  grid-column: span 2;
+}
